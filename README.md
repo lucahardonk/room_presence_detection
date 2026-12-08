@@ -2,6 +2,8 @@
 
 A doorway-crossing prototype built with an ESP32-C3 and two VL53L0X time-of-flight (ToF) distance sensors. The goal was to infer whether someone entered or left a room from the order in which they crossed two detection zones. The sensors observe the doorway, not the room itself but presence could be inferred as  N_of_people_that_entered - N_of_people_that_exited, starting from empty  = 0. This solves a real limitation of PIR sensors that only detects people in the room when they are moving, often misreading a long stationary persona (like a programmer ;) as absent and annoyingly turning off all lights in the room.
 
+![Doorway sensor prototype](concept_images/project_idea.png)
+
 ## How the finite-state machine works
 
 The ESP32-C3 enables the sensors one at a time using their `XSHUT` lines, assigns them distinct I²C addresses, and starts continuous ranging. At startup, the firmware averages one distance reading from each sensor to establish a shared reference(so even if a box was left in a doorway the sensor could re calibrate on a shorter door frame, even better the door frame isn't needed for setting up the sensor at all). A sensor is considered active when its reading is more than **100 mm below** that reference.
@@ -59,7 +61,9 @@ We discontinued the project rather than deploy a detector that could not reliabl
 
 ## Project images
 
-![Doorway sensor prototype](concept_images/project_idea.png)
+
+![ESP32-C3 and the two VL53L0X sensors](concept_images/pcd_design.png)
+
 
 ## A note on credentials
 
