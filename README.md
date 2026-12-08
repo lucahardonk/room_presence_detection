@@ -59,7 +59,7 @@ We discontinued the project rather than deploy a detector that could not reliabl
 
 ## Project images
 
-<!-- Add the project photos here after copying them into the repository. Use relative Markdown image paths so they render on GitHub. -->
+![Doorway sensor prototype](concept_images/project_idea.png)
 
 ## A note on credentials
 
