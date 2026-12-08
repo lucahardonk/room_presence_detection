@@ -59,7 +59,7 @@ We discontinued the project rather than deploy a detector that could not reliabl
 | [`2_tof_arduino_uno_shiled/`](2_tof_arduino_uno_shiled/) | KiCad schematic and PCB files for an Arduino Uno shield. |
 | [`home_assistant_trento/`](home_assistant_trento/) | Floor-plan assets for Home Assistant. |
 
-## Project images
+## Pcb 
 
 
 ![ESP32-C3 and the two VL53L0X sensors](concept_images/pcd_design.png)
